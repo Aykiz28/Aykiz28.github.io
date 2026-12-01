@@ -8,5 +8,12 @@ This portfolio showcases my work in software design and engineering, algorithms 
 
 The following video presents my code review for the Computer Science Capstone. It examines my work in Software Design and Engineering, Algorithms and Data Structures, and Databases.
 
-[https://drive.google.com/file/d/18z4ACrTfKM3FG8zF7G5K0TNeqSXGEZXe/view?usp=sharing](https://drive.google.com/file/d/18z4ACrTfKM3FG8zF7G5K0TNeqSXGEZXe/view?usp=sharing)
+[Watch My CS 499 Code Review][https://drive.google.com/file/d/18z4ACrTfKM3FG8zF7G5K0TNeqSXGEZXe/view?usp=sharing](https://drive.google.com/file/d/18z4ACrTfKM3FG8zF7G5K0TNeqSXGEZXe/view?usp=sharing)
 
+## Software Design and Engineering
+
+My Software Design and Engineering artifact is my enhanced Travlr Getaways project from CS 465. I improved the application by implementing reservation management, secure administrator authentication, and role-based access control.
+
+[Download the Enhanced Travlr Project](https://drive.google.com/file/d/1HgNG4qJhMo30rteI0Q8dWwxM0KNi-RW6/view?usp=sharing)
+
+[Read the Milestone Two Narrative]https://docs.google.com/document/d/1LZhU8AIj1W90Ol6NW-aBCAeLY374eCsz0lyCf0eothk/edit?usp=sharing
