@@ -18,3 +18,12 @@ My Software Design and Engineering artifact is my enhanced Travlr Getaways proje
 [Download the Enhanced Travlr Project](https://drive.google.com/file/d/1HgNG4qJhMo30rteI0Q8dWwxM0KNi-RW6/view?usp=sharing)
 
 [Read the Milestone Two Narrative](https://docs.google.com/document/d/1LZhU8AIj1W90Ol6NW-aBCAeLY374eCsz0lyCf0eothk/edit?usp=sharing)
+
+
+## Algorithms and Data Structures
+
+My Algorithms and Data Structures artifact is my Android Event Tracker application from CS 360. I improved the application by implementing event search and filtering features that allow users to organize and retrieve events by date and other criteria.
+
+[Download the Android Event Tracker Project](https://drive.google.com/file/d/1KUlzRUiQY_BUPXhpoFTmg5SQFUZTnTE1/view?usp=sharing)
+
+[Read the Milestone Three Narrative](https://docs.google.com/document/d/1BtfsnZVSPE_ZRS9gfet8Wc503iiP9ZFUfJvPYHTSIlk/edit?usp=sharing)
