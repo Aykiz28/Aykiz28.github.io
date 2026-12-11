@@ -27,6 +27,15 @@ My Software Design and Engineering artifact is my enhanced Travlr Getaways proje
 [Read the Milestone Two Narrative](https://docs.google.com/document/d/1LZhU8AIj1W90Ol6NW-aBCAeLY374eCsz0lyCf0eothk/edit?usp=sharing)
 
 
+## Algorithms and Data Structures
+
+My Algorithms and Data Structures artifact is my Android Event Tracker application from CS 360. I improved the application by implementing event search and filtering features that allow users to organize and retrieve events by date and other criteria.
+
+[Download the Android Event Tracker Project](https://drive.google.com/file/d/1YRvH-vMl24aRTR-bMTqy7ZqmnOhxPWiU/view?usp=sharing)
+
+[Read the Milestone Three Narrative](https://docs.google.com/document/d/1dMv0A2h6tebwA-8OspzdikHwL78j3id78oayRCLUKSU/edit?usp=sharing)
+
+
 ## Databases
 
 My Databases artifact is my Rescue Animal Dashboard from CS 340. This project uses MongoDB to store, query, and display animal shelter data. I enhanced the database functionality by implementing a compound index to support queries and retrieve animal records based on specific criteria.
