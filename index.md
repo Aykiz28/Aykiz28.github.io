@@ -4,6 +4,13 @@ Welcome to my Computer Science Capstone ePortfolio.
 
 This portfolio showcases my work in software design and engineering, algorithms and data structures, and databases. It demonstrates the skills I have developed throughout my Computer Science program and my preparation for a career in cybersecurity.
 
+## Professional Self-Assessment
+
+This professional self-assessment reflects on my experience in the Computer Science program, the skills I developed, and the knowledge I demonstrated throughout my capstone. It introduces my ePortfolio and explains how my coursework and project experience have prepared me for a career in computer science.
+
+[Read My Professional Self-Assessment](https://docs.google.com/document/d/18y9kpaMfxoKyiT9DILt6dW29WGx42BXOCx8TdPiFbPo/edit?usp=sharing)
+
+
 ## CS 499 Code Review
 
 The following video presents my code review for the Computer Science Capstone. It examines my work in Software Design and Engineering, Algorithms and Data Structures, and Databases.
